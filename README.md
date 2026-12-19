@@ -1,2 +1,2 @@
 # What-Makes-Sustainability-Matter-Consumer-Preferences-and-Purchase-Intentions-for-Salmon
-Dataset and r-code
+The dataset and Python analysis script supporting the findings of this study are publicly available on GitHub at: https://github.com
